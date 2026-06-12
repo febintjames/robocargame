@@ -1,0 +1,12 @@
+/* Simplified global reset to allow custom full-width layouts in App.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f1115;
+}
